@@ -1,0 +1,83 @@
+
+body{
+    background-color: rgba(0, 0, 0, 0.9);
+}
+.to-do-list{
+    padding: 20px;
+    width: max;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    align-items: center;
+    text-align: center;
+ 
+}
+
+h1{
+    font-size: 4rem;
+}
+
+button{
+    font-size: 1.7rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: backround-color 0.5 ease;
+}
+
+.add-button{
+    background-color: rgb(32, 90, 177);
+    padding: 10px;
+    
+}
+.add-button:hover{
+    background-color: rgb(32, 90, 120);
+}
+.delete-button{
+    background-color: rgb(177, 32, 32);
+}
+.delete-button:hover{
+    background-color: rgb(120, 32, 32);
+}
+.move-up-button{
+    margin-left: 5px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.move-up-button:hover{
+    background-color: rgba(0, 0, 0, 0.7);
+    
+}
+.move-down-button{
+    margin-left: 5px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.move-down-button:hover{
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+li{
+    font-size: 2rem;
+    font-weight: bold;
+    background-color: rgba(150, 150, 150, 0.6);
+    align-items: center;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 5px;
+    display: flex;
+    
+}
+.text{
+    flex: 1;
+}
+
+input[type="text"]{
+    font-size: 1.7rem;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: none;
+    
+}
+    
